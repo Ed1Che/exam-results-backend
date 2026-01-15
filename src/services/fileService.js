@@ -1,4 +1,4 @@
-const XLSX = require('exceljs');
+const XLSX = require('xlsx');
 const fs = require('fs').promises;
 const path = require('path');
 const logger = require('../utils/logger');

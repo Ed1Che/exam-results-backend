@@ -2,6 +2,8 @@ const fileService = require('../services/fileService');
 const emailService = require('../services/emailService');
 const notificationService = require('../services/notificationService');
 const { ResultSubmission, CourseEnrollment } = require('../models');
+const logger = require('../utils/logger');
+const { Lecturer, Course, Student, User, Result } = require('../models');
 
 class LecturerController {
   /**

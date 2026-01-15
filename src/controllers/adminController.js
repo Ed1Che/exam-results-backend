@@ -1,3 +1,9 @@
+const logger = require('../utils/logger');
+const { ResultSubmission, VerificationRequest, Course, Lecturer, Student, User, Result } = require('../models');
+const emailService = require('../services/emailService');
+const notificationService = require('../services/notificationService');
+const calculationService = require('../services/calculationService');
+
 class AdminController {
   /**
    * Get admin dashboard

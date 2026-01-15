@@ -1,4 +1,5 @@
 const logger = require('../utils/logger');
+const multer = require('multer'); 
 
 const errorHandler = (err, req, res, next) => {
   logger.error('Error:', {
